@@ -1,0 +1,199 @@
+  * {
+  /* margin: 0;
+  padding: 0; */
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+Formatting hero section
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("Denis.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero-content {
+  max-width: 800px;
+  color: #ffffff;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero h3 {
+  font-size: 1.5rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #f0f0f0;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  color: #e0e0e0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background-color: #1e90ff;
+  color: #ffffff;
+}
+
+.btn.primary:hover {
+  background-color: #0f6fd1;
+}
+
+.btn.secondary {
+  border: 2px solid #ffffff;
+  color: #ffffff;
+}
+
+.btn.secondary:hover {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero h2 {
+    font-size: 1.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+}
+
+    form{
+        margin: 40px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea{
+        display: block;
+        padding: 10px;
+        width: 80%;
+        font-family: monospace;
+        text-transform: uppercase;
+    }
+
+    input[type="submit"]{
+        text-align: center;
+        width: 80%;
+        padding: 5px;
+        display: block;
+        margin: 5px 0;
+    }
+/* 
+    #bigcontainer {
+        width: 800px;
+        margin: 0 auto; */
+    }
+
+    /* #leftcolumn{
+        width: 400px;
+        float: left;
+    }
+
+    #rightcolumn {
+        width:300px
+        float: right;
+    }
+
+    #experience {
+        clear: both */
+    }
+    table, {
+        width: 100%;  
+    }
+
+    th, td {
+        border: 2px solid;
+        border-collapse: collapse;
+    }
+
+    footer {
+  background-color: #F1F1F1;
+  text-align: center;
+  padding: 10px;
+    }
+
+   header {
+  background-color: #F1F1F1;
+  text-align: center;
+  padding: 10px;
+  font-color: 
+}
+
+nav {
+  overflow: hidden;
+  background-color: #333;
+}
+
+/* Navbar links */
+nav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+/* Links */
+/* Links - change color on hover */
+nav a:hover {
+  background-color: #ddd;
+  color: black;
+} 
+
+Create three equal columns that float next to each other
+.column {
+  float: left;
+  width: 33.33%;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+Responsive layout - makes the three columns stack on top of each other instead of next to each other on smaller screens (600px wide or less)
+@media screen and (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
+
